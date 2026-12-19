@@ -65,36 +65,11 @@ a{color: white}
   margin-bottom:20px;
 }
 
-.column0g {
-  float: left;
-  width: 100%;
-  margin-bottom:20px;
-  filter: saturate(0%);
-}
-.column2g {
-  float: left;
-  width: 50%;
-  margin-bottom:20px;
-  filter: saturate(0%);
-}
 .columng {
-  float: left;
-  width: 33.33%;
-  margin-bottom:20px;
   filter: saturate(0%);
+  color: white;
 }
-.column4g {
-  float: left;
-  width: 25%;
-  margin-bottom:20px;
-  filter: saturate(0%);
-}
-.column5g {
-  float: left;
-  width: 20%;
-  margin-bottom:20px;
-  filter: saturate(0%);
-}
+
 
 .county-info {
     transition: height 3s ease; /* Optional smooth transition */
@@ -224,9 +199,26 @@ color: black;
     color: black;  /* Link color */
 }
 
+/* Thin line idea, looks good but quite trashy. Also need to be done individually, unlike battenburg background */
+.usapolheader{
+background-image: url("AMER/USA/TBlue Line-US.png");
+background-repeat: no-repeat;	
+background-position: center;
+background-size: cover;
+color: black;
+}
+.usafireheader{
+background-image: url("AMER/USA/TRed Line-US.png");
+background-repeat: no-repeat;	
+background-position: center;
+background-size: cover;
+color: black;
+}
+
 /* UK */
 .ukpolheader{
 background-image: url("EURO/UK/PoliceStripe.png");
+/* background-image: url("EURO/UK/TBlue Line-UK.png"); */
 background-repeat: no-repeat;	
 background-position: center;
 background-size: cover;
@@ -237,11 +229,17 @@ color: black;
 }*/
 .ukfireheader{
 background-image: url("EURO/UK/FireStripe.png");
+/* background-image: url("EURO/UK/TRed Line-UK.png"); */ 
 background-repeat: no-repeat;	
 background-position: center;
 background-size: cover;
 color: black;
+/* filter: grayscale(50%); */
 }
+/* .ukfireheader img{  Trying to desaturate the battenburg without getting the badges */
+/*filter: saturate(100%);
+} */
+    
 /*.ukfireheader a {
 color: black;
 }*/
